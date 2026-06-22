@@ -1,0 +1,44 @@
+rules:
+  failed_syscalls:
+    enabled: true
+    severity: warn
+  permission_errors:
+    enabled: true
+    severity: error
+  slow_syscalls:
+    enabled: true
+    threshold_ms: 1000
+    severity: warn
+  network_anomalies:
+    enabled: true
+    severity: critical
+    suspicious_ports: [22, 3389, 4444, 1337]
+  resource_leaks:
+    enabled: true
+    severity: warn
+  suspicious_file_access:
+    enabled: true
+    severity: error
+  unusual_sequences:
+    enabled: true
+    severity: critical
+  rapid_failures:
+    enabled: true
+    severity: error
+    max_fails_per_sec: 5
+
+alerts:
+  console:
+    enabled: true
+    colored: true
+  jsonl:
+    enabled: true
+    path: "alerts.jsonl"
+  webhook:
+    enabled: false
+    url: "http://localhost:9090/webhook"
+  email:
+    enabled: false
+    smtp_host: "smtp.example.com"
+    to: "admin@example.com"
+    min_severity: critical

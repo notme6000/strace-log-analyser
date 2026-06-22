@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "strace-analyser"
+version = "0.1.0"
+description = "Parse strace logs, detect anomalies, trigger alerts"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+strace-analyser = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

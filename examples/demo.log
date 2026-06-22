@@ -1,0 +1,45 @@
+# --- Normal process (pid 1000) ---
+14:23:01.123456 1000 execve("/bin/ls", ["/bin/ls", "-la"], [/* 42 vars */]) = 0
+14:23:01.123789 1000 brk(NULL) = 0x560000001000
+14:23:01.124012 1000 mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0000000000
+14:23:01.124456 1000 open("/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+14:23:01.124567 1000 close(3) = 0
+14:23:01.124678 1000 open("/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+14:23:01.124789 1000 read(3, "\x7fELF", 832) = 832
+14:23:01.124890 1000 close(3) = 0
+14:23:01.125001 1000 open("/etc/hosts", O_RDONLY) = 3
+14:23:01.125112 1000 read(3, "127.0.0.1 localhost\n", 1024) = 20
+14:23:01.125223 1000 close(3) = 0
+14:23:01.125334 1000 write(1, "total 42\n", 9) = 9
+14:23:01.126001 1000 write(1, "drwxr-xr-x\n", 11) = 11
+14:23:01.126112 1000 close(1) = 0
+14:23:01.126334 1000 close(2) = 0
+
+# --- Normal process with -T durations (pid 1001) ---
+14:23:01.200001 1001 open("/etc/hostname", O_RDONLY) = 3 <0.000042>
+14:23:01.200050 1001 read(3, "myhost\n", 32) = 7 <0.000035>
+14:23:01.200100 1001 close(3) = 0 <0.000021>
+
+# --- Anomaly 1: Failed syscall (pid 1002) ---
+14:23:02.000001 1002 open("/nonexistent/file", O_RDONLY) = -1 ENOENT (No such file or directory)
+
+# --- Anomaly 2: Permission error + sensitive file (pid 2000) ---
+14:23:03.000001 2000 open("/etc/shadow", O_RDONLY) = -1 EACCES (Permission denied)
+
+# --- Anomaly 3: Suspicious network connection (pid 3000) ---
+14:23:04.000001 3000 socket(AF_INET, SOCK_STREAM, IPPROTO_TCP) = 3
+14:23:04.000012 3000 connect(3, {sa_family=AF_INET, sin_port=htons(4444), sin_addr=inet_addr("10.0.0.99")}, 16) = 0
+
+# --- Anomaly 4: Slow syscall via -T duration (pid 4000) ---
+14:23:05.000001 4000 read(4, "", 4096) = 0 <2.500000>
+
+# --- Anomaly 5: ptrace without fork (pid 5000) ---
+14:23:06.000001 5000 ptrace(PTRACE_TRACEME, 0, NULL, NULL) = 0
+
+# --- Anomaly 6: Rapid repeated failures (pid 6000) ---
+14:23:07.000001 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)
+14:23:07.000502 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)
+14:23:07.001003 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)
+14:23:07.001504 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)
+14:23:07.002005 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)
+14:23:07.002506 6000 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("192.168.1.1")}, 16) = -1 ETIMEDOUT (Connection timed out)

@@ -1,0 +1,1278 @@
+execve("/home/akira/others/env/bin/python", ["python", "simulation.py"], 0x7ffc44423800 /* 41 vars */) = 0
+brk(NULL)                               = 0x557a6edc8000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=160515, ...}) = 0
+mmap(NULL, 160515, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8dc4be7000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/libpython3.14.so.1.0", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0755, st_size=6377256, ...}) = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4be5000
+mmap(NULL, 6842056, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f8dc4400000
+mmap(0x7f8dc443d000, 3543040, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3d000) = 0x7f8dc443d000
+mmap(0x7f8dc479e000, 1650688, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x39e000) = 0x7f8dc479e000
+mmap(0x7f8dc4931000, 933888, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x531000) = 0x7f8dc4931000
+mmap(0x7f8dc4a15000, 464584, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4a15000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\200y\2\0\0\0\0\0"..., 832) = 832
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 896, 64) = 896
+fstat(3, {st_mode=S_IFREG|0755, st_size=2190624, ...}) = 0
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 896, 64) = 896
+mmap(NULL, 2214768, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f8dc4000000
+mmap(0x7f8dc4024000, 1531904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x24000) = 0x7f8dc4024000
+mmap(0x7f8dc419a000, 479232, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19a000) = 0x7f8dc419a000
+mmap(0x7f8dc420f000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x20e000) = 0x7f8dc420f000
+mmap(0x7f8dc4215000, 31600, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4215000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0755, st_size=1251952, ...}) = 0
+mmap(NULL, 1253704, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f8dc4ab2000
+mmap(0x7f8dc4ac2000, 626688, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x7f8dc4ac2000
+mmap(0x7f8dc4b5b000, 557056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa9000) = 0x7f8dc4b5b000
+mmap(0x7f8dc4be3000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x130000) = 0x7f8dc4be3000
+close(3)                                = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4ab0000
+arch_prctl(ARCH_SET_FS, 0x7f8dc4ab0bc0) = 0
+set_tid_address(0x7f8dc4ab11e8)         = 24176
+set_robust_list(0x7f8dc4ab0ea0, 24)     = 0
+rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0
+mprotect(0x7f8dc420f000, 16384, PROT_READ) = 0
+mprotect(0x7f8dc4be3000, 4096, PROT_READ) = 0
+mprotect(0x7f8dc4931000, 356352, PROT_READ) = 0
+mprotect(0x557a3628d000, 4096, PROT_READ) = 0
+mprotect(0x7f8dc4c51000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+getrandom("\x72\xe1\x6d\x3f\x00\x9e\xc4\xf1", 8, GRND_NONBLOCK) = 8
+munmap(0x7f8dc4be7000, 160515)          = 0
+getrandom("\x4c\x8b\xe1\xf6\x6f\x11\xcc\xbf\x50\x9c\x03\x97\xad\x1f\x27\x9d\x0c\x54\xc2\xb6\xa9\xe9\x2d\x1b\x96\xf5\x99\xb8\x1a\x31\x65\xed", 32, GRND_NONBLOCK) = 32
+open("/proc/sys/vm/overcommit_memory", O_RDONLY) = 3
+read(3, "0\n", 32)                      = 2
+close(3)                                = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=876147735}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=876194881}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=876240699}) = 0
+brk(NULL)                               = 0x557a6edc8000
+brk(0x557a6ede9000)                     = 0x557a6ede9000
+openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=3064432, ...}) = 0
+mmap(NULL, 3064432, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f8dc3c00000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/gconv/gconv-modules", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=3916, ...}) = 0
+read(3, "# GNU libc iconv configuration.\n"..., 4096) = 3916
+read(3, "", 4096)                       = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/gconv/gconv-modules.d", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6edcbea0 /* 3 entries */, 32768) = 96
+openat(AT_FDCWD, "/usr/lib/gconv/gconv-modules.d/gconv-modules-extra.conf", O_RDONLY|O_CLOEXEC) = 4
+fstat(4, {st_mode=S_IFREG|0644, st_size=53974, ...}) = 0
+read(4, "# GNU libc iconv configuration.\n"..., 4096) = 4096
+read(4, "B1002//\tJUS_I.B1.002//\nmodule\tJU"..., 4096) = 4096
+read(4, "59-5//\nalias\tISO_8859-5//\t\tISO-8"..., 4096) = 4096
+read(4, "59-16//\t\tINTERNAL\t\tISO8859-16\t1\n"..., 4096) = 4096
+read(4, "-SE-A\t1\nmodule\tINTERNAL\t\tEBCDIC-"..., 4096) = 4096
+read(4, "97\t\t1\n\n#\tfrom\t\t\tto\t\t\tmodule\t\tcos"..., 4096) = 4096
+read(4, "1\n\n#\tfrom\t\t\tto\t\t\tmodule\t\tcost\nal"..., 4096) = 4096
+read(4, "6//\t\tIBM1046//\nalias\tCP1046//\t\tI"..., 4096) = 4096
+read(4, "\tto\t\t\tmodule\t\tcost\nalias\tRUSCII/"..., 4096) = 4096
+brk(0x557a6ee0a000)                     = 0x557a6ee0a000
+read(4, "03//\nmodule\tCSN_369103//\t\tINTERN"..., 4096) = 4096
+read(4, "\tmodule\t\tcost\nalias\tISO-IR-8-1//"..., 4096) = 4096
+read(4, "IBM1156\t\t1\n\n#\tfrom\t\t\tto\t\t\tmodule"..., 4096) = 4096
+read(4, "\t\tIBM1166//\nalias\tCP1166//\t\tIBM1"..., 4096) = 4096
+read(4, "alias\tROMAN9//\t\tHP-ROMAN9//\nalia"..., 4096) = 726
+read(4, "", 4096)                       = 0
+close(4)                                = 0
+getdents64(3, 0x557a6edcbea0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+futex(0x7f8dc42146ec, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+getcwd("/home/akira/others", 4096)      = 19
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4c0e000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4c0d000
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+getrandom("\x2f\x84\xd6\x71\x5e\xd1\xba\x0e\xe5\x8b\x6e\x70\x69\xc6\x98\x11\x2a\xa8\x17\xd3\x72\xe0\x1c\xde\xee\x7c\x39\x40\xb7\xef\xcc\xca", 32, 0) = 32
+gettid()                                = 24176
+openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+read(3, "557a3628a000-557a3628b000 r--p 0"..., 1024) = 1024
+read(3, "13000-7f8dc4215000 rw-p 00212000"..., 1024) = 1024
+read(3, "f8dc4be3000-7f8dc4be4000 r--p 00"..., 1024) = 1024
+read(3, "b000 103:02 1575932             "..., 1024) = 282
+lseek(3, 0, SEEK_CUR)                   = 3354
+lseek(3, 3270, SEEK_SET)                = 3270
+close(3)                                = 0
+sched_getaffinity(24176, 32, [0 1 2 3 4 5 6 7 8 9 10 11]) = 8
+mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4300000
+mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc42bf000
+mmap(NULL, 135168, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4bec000
+brk(0x557a6ee2b000)                     = 0x557a6ee2b000
+mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4be8000
+brk(0x557a6ee4c000)                     = 0x557a6ee4c000
+newfstatat(AT_FDCWD, "/home/akira/others/env/bin/python", {st_mode=S_IFREG|0755, st_size=14424, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/env/pyvenv.cfg", O_RDONLY) = 3
+fcntl(3, F_GETFD)                       = 0
+fcntl(3, F_SETFD, FD_CLOEXEC)           = 0
+fstat(3, {st_mode=S_IFREG|0644, st_size=161, ...}) = 0
+read(3, "home = /usr/bin\ninclude-system-s"..., 32768) = 161
+read(3, "", 28672)                      = 0
+close(3)                                = 0
+readlink("/home/akira/others/env/bin/python", "python3", 4096) = 7
+readlink("/home/akira/others/env/bin/python3", "/usr/bin/python3", 4096) = 16
+readlink("/usr/bin/python3", "python3.14", 4096) = 10
+readlink("/usr/bin/python3.14", 0x7ffc34454840, 4096) = -1 EINVAL (Invalid argument)
+readlink("/usr/bin/python3.14", 0x7ffc34454840, 4096) = -1 EINVAL (Invalid argument)
+openat(AT_FDCWD, "/usr/lib/libpython3.14.so.1.0._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/home/akira/others/env/bin/python._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/bin/python3.14._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/Modules/Setup.local", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/lib/python314.zip", 0x7ffc344594f0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python314.zip", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/lib/python3.14/os.py", 0x7ffc344594f0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/lib/python3.14/os.pyc", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/lib/python314.zip", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python314.zip", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/lib/python3.14/os.py", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/lib/python3.14/os.pyc", 0x7ffc34459820, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/os.py", {st_mode=S_IFREG|0644, st_size=41959, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc3f00000
+brk(0x557a6ee6d000)                     = 0x557a6ee6d000
+openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=285, ...}) = 0
+fstat(3, {st_mode=S_IFREG|0644, st_size=285, ...}) = 0
+read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 285
+lseek(3, -169, SEEK_CUR)                = 116
+read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 169
+lseek(3, 284, SEEK_SET)                 = 284
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python314.zip", 0x7ffc34459110, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib", {st_mode=S_IFDIR|0755, st_size=229376, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python314.zip", 0x7ffc34459570, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6ee55f80 /* 201 entries */, 32768) = 6776
+getdents64(3, 0x557a6ee55f80 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.cpython-314-x86_64-linux-gnu.so", 0x7ffc34459570, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.abi3.so", 0x7ffc34459570, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.so", 0x7ffc34459570, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.py", {st_mode=S_IFREG|0644, st_size=5945, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.py", {st_mode=S_IFREG|0644, st_size=5945, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fcntl(3, F_GETFD)                       = 0x1 (flags FD_CLOEXEC)
+fstat(3, {st_mode=S_IFREG|0644, st_size=6738, ...}) = 0
+mmap(NULL, 135168, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4a8f000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=890450340}) = 0
+read(3, "+\16\r\n\3\0\0\0\267\r\"\324k\223\240.\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0"..., 6739) = 6738
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=890609098}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=890661482}) = 0
+close(3)                                = 0
+munmap(0x7f8dc4a8f000, 135168)          = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/__init__.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=5945, ...}) = 0
+brk(0x557a6ee9b000)                     = 0x557a6ee9b000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=891101856}) = 0
+read(3, "\"\"\" Standard \"encodings\" Package"..., 5946) = 5945
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=891253489}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=891303219}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6ee61ce0 /* 126 entries */, 32768) = 4264
+getdents64(3, 0x557a6ee61ce0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/aliases.py", {st_mode=S_IFREG|0644, st_size=15957, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/aliases.py", {st_mode=S_IFREG|0644, st_size=15957, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/__pycache__/aliases.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=12556, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=893417291}) = 0
+read(3, "+\16\r\n\3\0\0\0\33jA5\251\7sC\343\0\0\0\0\0\0\0\0\0\0\0\0\25\0\0"..., 12557) = 12556
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=893576678}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=893627595}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/aliases.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=15957, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=893901318}) = 0
+read(3, "\"\"\" Encoding Aliases Support\n\n  "..., 15958) = 15957
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=894081029}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=894141655}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/utf_8.py", {st_mode=S_IFREG|0644, st_size=1005, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/encodings/utf_8.py", {st_mode=S_IFREG|0644, st_size=1005, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/__pycache__/utf_8.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=2330, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=894967713}) = 0
+read(3, "+\16\r\n\3\0\0\0\2q\342u\243\275\244\234\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 2331) = 2330
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=895129056}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=895178715}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/encodings/utf_8.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=1005, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=895444406}) = 0
+read(3, "\"\"\" Python 'utf-8' Codec\n\n\nWritt"..., 1006) = 1005
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=895589475}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=895638646}) = 0
+close(3)                                = 0
+rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGXFSZ, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGHUP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTRAP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+rt_sigaction(SIGABRT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGKILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGUSR1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGUSR2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, 8) = 0
+rt_sigaction(SIGALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGSTKFLT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGCONT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGSTOP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTSTP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTTIN, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTTOU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGURG, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGXCPU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGXFSZ, NULL, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, 8) = 0
+rt_sigaction(SIGVTALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGPROF, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGIO, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGPWR, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGSYS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_3, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_4, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_5, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_6, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_7, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_8, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_9, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_10, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_11, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_12, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_13, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_14, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_15, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_16, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_17, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_18, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_19, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_20, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_21, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_22, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_23, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_24, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_25, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_26, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_27, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_28, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_29, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_30, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_31, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_32, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGINT, {sa_handler=0x7f8dc44dc409, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+fstat(0, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0x4), ...}) = 0
+fcntl(0, F_GETFD)                       = 0
+fstat(0, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0x4), ...}) = 0
+ioctl(0, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+lseek(0, 0, SEEK_CUR)                   = -1 ESPIPE (Illegal seek)
+ioctl(0, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+fcntl(1, F_GETFD)                       = 0
+fstat(1, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0x4), ...}) = 0
+ioctl(1, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+brk(0x557a6eecb000)                     = 0x557a6eecb000
+lseek(1, 0, SEEK_CUR)                   = -1 ESPIPE (Illegal seek)
+ioctl(1, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+fcntl(2, F_GETFD)                       = 0
+fstat(2, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0x4), ...}) = 0
+ioctl(2, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+lseek(2, 0, SEEK_CUR)                   = -1 ESPIPE (Illegal seek)
+ioctl(2, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+brk(0x557a6eeec000)                     = 0x557a6eeec000
+brk(0x557a6ef0d000)                     = 0x557a6ef0d000
+newfstatat(AT_FDCWD, "/home/akira/others/env/bin/pyvenv.cfg", 0x7ffc34458d30, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/home/akira/others/env/pyvenv.cfg", {st_mode=S_IFREG|0644, st_size=161, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/env/pyvenv.cfg", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=161, ...}) = 0
+brk(0x557a6ef38000)                     = 0x557a6ef38000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=904094166}) = 0
+read(3, "home = /usr/bin\ninclude-system-s"..., 8192) = 161
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=904227291}) = 0
+read(3, "", 8192)                       = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=904332617}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=904382068}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6eef78e0 /* 4 entries */, 32768) = 112
+getdents64(3, 0x557a6eef78e0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6eef78e0 /* 4 entries */, 32768) = 112
+getdents64(3, 0x557a6eef78e0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6eef78e0 /* 79 entries */, 32768) = 5024
+getdents64(3, 0x557a6eef78e0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6eeffc10 /* 4 entries */, 32768) = 112
+getdents64(3, 0x557a6eeffc10 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others/simulation.py", {st_mode=S_IFREG|0644, st_size=498, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/simulation.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=498, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=906795357}) = 0
+lseek(3, 0, SEEK_END)                   = 498
+lseek(3, 0, SEEK_CUR)                   = 498
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=906939936}) = 0
+lseek(3, 0, SEEK_SET)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=907056298}) = 0
+read(3, "#!/usr/bin/env python3\n\nimport o"..., 131072) = 498
+read(3, "", 130574)                     = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=907220574}) = 0
+lseek(3, 0, SEEK_SET)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=907316261}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=907366410}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others/simulation.py", {st_mode=S_IFREG|0644, st_size=498, ...}, 0) = 0
+readlink("simulation.py", 0x7ffc344481b0, 4096) = -1 EINVAL (Invalid argument)
+getcwd("/home/akira/others", 1024)      = 19
+readlink("/home/akira/others/simulation.py", 0x7ffc34448da0, 1023) = -1 EINVAL (Invalid argument)
+openat(AT_FDCWD, "/home/akira/others/simulation.py", O_RDONLY) = 3
+ioctl(3, FIOCLEX)                       = 0
+fstat(3, {st_mode=S_IFREG|0644, st_size=498, ...}) = 0
+ioctl(3, TCGETS2, 0x7ffc3445a1c0)       = -1 ENOTTY (Inappropriate ioctl for device)
+lseek(3, 0, SEEK_CUR)                   = 0
+fstat(3, {st_mode=S_IFREG|0644, st_size=498, ...}) = 0
+read(3, "#!/usr/bin/env python3\n\nimport o"..., 4096) = 498
+lseek(3, 0, SEEK_SET)                   = 0
+read(3, "#!/usr/bin/env python3\n\nimport o"..., 4096) = 498
+read(3, "", 4096)                       = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6ef0a830 /* 6 entries */, 32768) = 192
+getdents64(3, 0x557a6ef0a830 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/lib-dynload", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/home/akira/others/env/lib/python3.14/site-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=909378299}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=909430334}) = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/traceback.py", {st_mode=S_IFREG|0644, st_size=70130, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/traceback.py", {st_mode=S_IFREG|0644, st_size=70130, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/traceback.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=78663, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=909973938}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+read(3, "+\16\r\n\3\0\0\0M\3578\253\306pz\371\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0"..., 78664) = 78663
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=910252690}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=910303607}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/traceback.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=70130, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=910575165}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+brk(0x557a6ef69000)                     = 0x557a6ef69000
+read(3, "\"\"\"Extract, format and print inf"..., 70131) = 70130
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=910884789}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=910934658}) = 0
+close(3)                                = 0
+brk(0x557a6ef40000)                     = 0x557a6ef40000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.cpython-314-x86_64-linux-gnu.so", 0x7ffc344584a0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.abi3.so", 0x7ffc344584a0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.so", 0x7ffc344584a0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.py", {st_mode=S_IFREG|0644, st_size=52903, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.py", {st_mode=S_IFREG|0644, st_size=52903, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/collections/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=74759, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=912822083}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+read(3, "+\16\r\n\3\0\0\0N\263\345\361\207\7\262;\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0"..., 74760) = 74759
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=913052432}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=913104048}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/collections/__init__.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=52903, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=913373510}) = 0
+brk(0x557a6ef6d000)                     = 0x557a6ef6d000
+read(3, "'''This module implements specia"..., 52904) = 52903
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=913619295}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=913669304}) = 0
+close(3)                                = 0
+brk(0x557a6ef40000)                     = 0x557a6ef40000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/keyword.py", {st_mode=S_IFREG|0644, st_size=1073, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/keyword.py", {st_mode=S_IFREG|0644, st_size=1073, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/keyword.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=1531, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915070537}) = 0
+read(3, "+\16\r\n\3\0\0\0\30\345MR0J\261\206\343\0\0\0\0\0\0\0\0\0\0\0\0\3\0\0"..., 1532) = 1531
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915219447}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915269526}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/keyword.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=1073, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915543319}) = 0
+read(3, "\"\"\"Keywords (from \"Grammar/pytho"..., 1074) = 1073
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915689435}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=915739025}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/operator.py", {st_mode=S_IFREG|0644, st_size=11158, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/operator.py", {st_mode=S_IFREG|0644, st_size=11158, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/operator.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=18996, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=916387118}) = 0
+read(3, "+\16\r\n\3\0\0\0\16\232\336\270\205L\\>\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 18997) = 18996
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=916544968}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=916595605}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/operator.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=11158, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=916859410}) = 0
+read(3, "\"\"\"\nOperator Interface\n\nThis mod"..., 11159) = 11158
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=917022848}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=917076768}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/reprlib.py", {st_mode=S_IFREG|0644, st_size=8064, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/reprlib.py", {st_mode=S_IFREG|0644, st_size=8064, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/reprlib.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=11680, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918034205}) = 0
+read(3, "+\16\r\n\3\0\0\0t\254\0\23\23\246O\210\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 11681) = 11680
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918186817}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918237245}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/reprlib.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=8064, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918498256}) = 0
+read(3, "\"\"\"Redo the builtin repr() (repr"..., 8065) = 8064
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918645769}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=918695848}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/linecache.py", {st_mode=S_IFREG|0644, st_size=8044, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/linecache.py", {st_mode=S_IFREG|0644, st_size=8044, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/linecache.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=9498, ...}) = 0
+brk(0x557a6ef62000)                     = 0x557a6ef62000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920000415}) = 0
+read(3, "+\16\r\n\3\0\0\0\267nt\206\355\341\27\227\343\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0"..., 9499) = 9498
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920176355}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920226295}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/linecache.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=8044, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920491706}) = 0
+read(3, "\"\"\"Cache lines from Python sourc"..., 8045) = 8044
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920646483}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=920696841}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/textwrap.py", {st_mode=S_IFREG|0644, st_size=19382, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/textwrap.py", {st_mode=S_IFREG|0644, st_size=19382, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/textwrap.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=18434, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=921423649}) = 0
+read(3, "+\16\r\n\3\0\0\0e\30c\255\236\2759\371\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 18435) = 18434
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=921579683}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=921629693}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/textwrap.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=19382, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=921891123}) = 0
+read(3, "\"\"\"Text wrapping and filling.\n\"\""..., 19383) = 19382
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=922081521}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=922136908}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.cpython-314-x86_64-linux-gnu.so", 0x7ffc34457fb0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.abi3.so", 0x7ffc34457fb0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.so", 0x7ffc34457fb0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.py", {st_mode=S_IFREG|0644, st_size=17876, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.py", {st_mode=S_IFREG|0644, st_size=17876, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=19965, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923042659}) = 0
+read(3, "+\16\r\n\3\0\0\0?\n^a\210\367\20\202\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0"..., 19966) = 19965
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923197646}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923247864}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__init__.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=17876, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923517536}) = 0
+read(3, "#\n# Secret Labs' Regular Express"..., 17877) = 17876
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923678809}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=923729447}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/enum.py", {st_mode=S_IFREG|0644, st_size=85442, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/enum.py", {st_mode=S_IFREG|0644, st_size=85442, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/enum.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=88026, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=924447175}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+read(3, "+\16\r\n\3\0\0\0\247\314\251\362pj\17y\343\0\0\0\0\0\0\0\0\0\0\0\0\t\0\0"..., 88027) = 88026
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=924712098}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=924762107}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/enum.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=85442, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=925037506}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+brk(0x557a6ef92000)                     = 0x557a6ef92000
+read(3, "import sys\nimport builtins as bl"..., 85443) = 85442
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=925354254}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=925404612}) = 0
+close(3)                                = 0
+mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc3b00000
+brk(0x557a6ef57000)                     = 0x557a6ef57000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/types.py", {st_mode=S_IFREG|0644, st_size=11459, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/types.py", {st_mode=S_IFREG|0644, st_size=11459, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/types.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=15840, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=926717072}) = 0
+brk(0x557a6ef7b000)                     = 0x557a6ef7b000
+read(3, "+\16\r\n\3\0\0\0\270\276t/Rw J\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0"..., 15841) = 15840
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=926927725}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=926977524}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/types.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=11459, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=927257883}) = 0
+read(3, "\"\"\"\nDefine names for built-in ty"..., 11460) = 11459
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=927415244}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=927464973}) = 0
+close(3)                                = 0
+brk(0x557a6ef57000)                     = 0x557a6ef57000
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(3, 0x557a6ef3e0f0 /* 8 entries */, 32768) = 248
+getdents64(3, 0x557a6ef3e0f0 /* 0 entries */, 32768) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_compiler.py", {st_mode=S_IFREG|0644, st_size=26855, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_compiler.py", {st_mode=S_IFREG|0644, st_size=26855, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__pycache__/_compiler.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=29663, ...}) = 0
+brk(0x557a6ef7f000)                     = 0x557a6ef7f000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=930295726}) = 0
+read(3, "+\16\r\n\3\0\0\0\357\254\316WW\327\322=\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0"..., 29664) = 29663
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=930473273}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=930523352}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/_compiler.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=26855, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=930787855}) = 0
+read(3, "#\n# Secret Labs' Regular Express"..., 26856) = 26855
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=930966030}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=931027424}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_parser.py", {st_mode=S_IFREG|0644, st_size=40353, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_parser.py", {st_mode=S_IFREG|0644, st_size=40353, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__pycache__/_parser.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=45253, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=931849711}) = 0
+read(3, "+\16\r\n\3\0\0\0\37\6\27\372\257\347iq\343\0\0\0\0\0\0\0\0\0\0\0\0\27\0\0"..., 45254) = 45253
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=932041016}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=932092981}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/_parser.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=40353, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=932358742}) = 0
+read(3, "#\n# Secret Labs' Regular Express"..., 40354) = 40353
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=932542923}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=932593072}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_constants.py", {st_mode=S_IFREG|0644, st_size=6036, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_constants.py", {st_mode=S_IFREG|0644, st_size=6036, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__pycache__/_constants.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=5623, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=933370937}) = 0
+read(3, "+\16\r\n\3\0\0\0 \6f\"\215\304\270D\343\0\0\0\0\0\0\0\0\0\0\0\0\24\0\0"..., 5624) = 5623
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=933528229}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=933578727}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/_constants.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=6036, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=933838970}) = 0
+read(3, "#\n# Secret Labs' Regular Express"..., 6037) = 6036
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=933986552}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=934051438}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_casefix.py", {st_mode=S_IFREG|0644, st_size=5444, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/re/_casefix.py", {st_mode=S_IFREG|0644, st_size=5444, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/__pycache__/_casefix.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=1808, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=934976328}) = 0
+read(3, "+\16\r\n\3\0\0\0\372&}\2247x(l\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 1809) = 1808
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=935143816}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=935193965}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/re/_casefix.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=5444, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=935460075}) = 0
+read(3, "# Auto-generated by Tools/build/"..., 5445) = 5444
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=935607937}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=935657667}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/functools.py", {st_mode=S_IFREG|0644, st_size=43561, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/functools.py", {st_mode=S_IFREG|0644, st_size=43561, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/functools.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=48007, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=936609167}) = 0
+read(3, "+\16\r\n\3\0\0\0\370\200{\337Y\372\300B\343\0\0\0\0\0\0\0\0\0\0\0\0\v\0\0"..., 48008) = 48007
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=936832462}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=936898745}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/functools.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=43561, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=937251044}) = 0
+brk(0x557a6efaa000)                     = 0x557a6efaa000
+read(3, "\"\"\"functools.py - Tools for work"..., 43562) = 43561
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=937555289}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=937702941}) = 0
+close(3)                                = 0
+brk(0x557a6ef77000)                     = 0x557a6ef77000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/copyreg.py", {st_mode=S_IFREG|0644, st_size=7716, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/copyreg.py", {st_mode=S_IFREG|0644, st_size=7716, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/copyreg.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=7916, ...}) = 0
+brk(0x557a6efa1000)                     = 0x557a6efa1000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=941556576}) = 0
+read(3, "+\16\r\n\3\0\0\0\331z\25\206b\362[g\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0"..., 7917) = 7916
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=941698572}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=941745927}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/copyreg.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=7716, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=941992131}) = 0
+read(3, "\"\"\"Helper to provide extensibili"..., 7717) = 7716
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=942147047}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=942193913}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/warnings.py", {st_mode=S_IFREG|0644, st_size=1966, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/warnings.py", {st_mode=S_IFREG|0644, st_size=1966, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/warnings.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=2496, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=943702009}) = 0
+read(3, "+\16\r\n\3\0\0\0;\377%\372\270\304dM\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 2497) = 2496
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=943840302}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=943887378}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/warnings.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=1966, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=944137843}) = 0
+read(3, "import sys\n\n__all__ = [\n    \"war"..., 1967) = 1966
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=944274530}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=944321186}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_py_warnings.py", {st_mode=S_IFREG|0644, st_size=30631, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_py_warnings.py", {st_mode=S_IFREG|0644, st_size=30631, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/_py_warnings.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=36980, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=944885884}) = 0
+read(3, "+\16\r\n\3\0\0\0^\355M=\373\27\351@\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 36981) = 36980
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=945070624}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=945118189}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/_py_warnings.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=30631, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=945359294}) = 0
+read(3, "\"\"\"Python part of the warnings s"..., 30632) = 30631
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=945535024}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=945582310}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/codeop.py", {st_mode=S_IFREG|0644, st_size=5902, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/codeop.py", {st_mode=S_IFREG|0644, st_size=5902, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/codeop.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=6958, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=946564332}) = 0
+read(3, "+\16\r\n\3\0\0\0I\32\35\21\207B\1_\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0"..., 6959) = 6958
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=946703743}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=946751307}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/codeop.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=5902, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=946990946}) = 0
+read(3, "r\"\"\"Utilities to compile possibl"..., 5903) = 5902
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=947136364}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=947183230}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/__future__.py", {st_mode=S_IFREG|0644, st_size=5218, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/__future__.py", {st_mode=S_IFREG|0644, st_size=5218, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/__future__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=4778, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=947743946}) = 0
+read(3, "+\16\r\n\3\0\0\0\332\247k\37\320\273\2\261\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 4779) = 4778
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=947884335}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=947930992}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__future__.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=5218, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=948187672}) = 0
+read(3, "\"\"\"Record of phased-in incompati"..., 5219) = 5218
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=948325547}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=948374368}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/tokenize.py", {st_mode=S_IFREG|0644, st_size=21849, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/tokenize.py", {st_mode=S_IFREG|0644, st_size=21849, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/tokenize.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=26944, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949012823}) = 0
+read(3, "+\16\r\n\3\0\0\0004Gn<_\213\263\232\343\0\0\0\0\0\0\0\0\0\0\0\0\n\0\0"..., 26945) = 26944
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949169555}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949216980}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/tokenize.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=21849, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949461438}) = 0
+read(3, "\"\"\"Tokenization help for Python "..., 21850) = 21849
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949614539}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=949661125}) = 0
+close(3)                                = 0
+mmap(NULL, 208896, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc428c000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/token.py", {st_mode=S_IFREG|0644, st_size=2584, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/token.py", {st_mode=S_IFREG|0644, st_size=2584, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/token.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=3874, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951041474}) = 0
+read(3, "+\16\r\n\3\0\0\0\332VGH3c\275t\343\0\0\0\0\0\0\0\0\0\0\0\0\35\0\0"..., 3875) = 3874
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951181304}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951227891}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/token.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=2584, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951471371}) = 0
+read(3, "\"\"\"Token constants.\"\"\"\n# Auto-ge"..., 2585) = 2584
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951608337}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=951654994}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_colorize.py", {st_mode=S_IFREG|0644, st_size=11031, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_colorize.py", {st_mode=S_IFREG|0644, st_size=11031, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/_colorize.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=18517, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=953433251}) = 0
+read(3, "+\16\r\n\3\0\0\0:\352Kx-\311\330n\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0"..., 18518) = 18517
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=953577760}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=953624836}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/_colorize.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=11031, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=953866919}) = 0
+read(3, "import os\nimport sys\n\nfrom colle"..., 11032) = 11031
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=954015410}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=954064651}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/dataclasses.py", {st_mode=S_IFREG|0644, st_size=71536, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/dataclasses.py", {st_mode=S_IFREG|0644, st_size=71536, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/dataclasses.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=54892, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=954941906}) = 0
+read(3, "+\16\r\n\3\0\0\0\f\6\234\10!!\251D\343\0\0\0\0\0\0\0\0\0\0\0\0\34\0\0"..., 54893) = 54892
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=955164502}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=955231134}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/dataclasses.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=71536, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=955505905}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+read(3, "import re\nimport sys\nimport copy"..., 71537) = 71536
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=955728082}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=955774320}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/copy.py", {st_mode=S_IFREG|0644, st_size=8582, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/copy.py", {st_mode=S_IFREG|0644, st_size=8582, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/copy.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=10112, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=956643752}) = 0
+read(3, "+\16\r\n\3\0\0\0p]\25s:0\241,\343\0\0\0\0\0\0\0\0\0\0\0\0\24\0\0"..., 10113) = 10112
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=956783652}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=956830378}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/copy.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=8582, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=957080703}) = 0
+read(3, "\"\"\"Generic (shallow and deep) co"..., 8583) = 8582
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=957221720}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=957269005}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/weakref.py", {st_mode=S_IFREG|0644, st_size=17771, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/weakref.py", {st_mode=S_IFREG|0644, st_size=17771, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/weakref.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=27630, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=957831049}) = 0
+read(3, "+\16\r\n\3\0\0\0T\370\325\21\331\"y\26\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 27631) = 27630
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=957974232}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=958035276}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/weakref.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=17771, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=958286020}) = 0
+read(3, "\"\"\"Weak reference support for Py"..., 17772) = 17771
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=958426758}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=958473485}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_weakrefset.py", {st_mode=S_IFREG|0644, st_size=3962, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_weakrefset.py", {st_mode=S_IFREG|0644, st_size=3962, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/_weakrefset.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=9401, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959170399}) = 0
+read(3, "+\16\r\n\3\0\0\0\235.\243NN\2654V\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 9402) = 9401
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959312953}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959360587}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/_weakrefset.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=3962, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959598759}) = 0
+read(3, "# Access WeakSet through the wea"..., 3963) = 3962
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959736703}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=959783290}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/inspect.py", {st_mode=S_IFREG|0644, st_size=127343, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/inspect.py", {st_mode=S_IFREG|0644, st_size=127343, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/inspect.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=139596, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=960704338}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+mmap(NULL, 143360, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc4a8d000
+read(3, "+\16\r\n\3\0\0\0\215\230\t\333\276\327\262\340\343\0\0\0\0\0\0\0\0\0\0\0\0\f\0\0"..., 139597) = 139596
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=961089883}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=961136679}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/inspect.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=127343, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=961377296}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+brk(0x557a6efd4000)                     = 0x557a6efd4000
+read(3, "\"\"\"Get useful information from l"..., 127344) = 127343
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=961702215}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=961748941}) = 0
+close(3)                                = 0
+mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8dc3a00000
+munmap(0x7f8dc4a8d000, 143360)          = 0
+brk(0x557a6efa7000)                     = 0x557a6efa7000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/annotationlib.py", {st_mode=S_IFREG|0644, st_size=44420, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/annotationlib.py", {st_mode=S_IFREG|0644, st_size=44420, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/annotationlib.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=49656, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=963424107}) = 0
+brk(0x557a6efd3000)                     = 0x557a6efd3000
+read(3, "+\16\r\n\3\0\0\0\377\320/qyP\357\240\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0"..., 49657) = 49656
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=963654945}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=963701462}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/annotationlib.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=44420, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=963944383}) = 0
+read(3, "\"\"\"Helpers for introspecting and"..., 44421) = 44420
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=964126819}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=964173685}) = 0
+close(3)                                = 0
+brk(0x557a6efa9000)                     = 0x557a6efa9000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/ast.py", {st_mode=S_IFREG|0644, st_size=25479, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/ast.py", {st_mode=S_IFREG|0644, st_size=25479, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/ast.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=31594, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965037459}) = 0
+brk(0x557a6efd0000)                     = 0x557a6efd0000
+read(3, "+\16\r\n\3\0\0\0u\273=\1p\316~\342\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0"..., 31595) = 31594
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965250906}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965297982}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/ast.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=25479, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965540973}) = 0
+read(3, "\"\"\"\nThe `ast` module helps Pytho"..., 25480) = 25479
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965697845}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=965744711}) = 0
+close(3)                                = 0
+brk(0x557a6efaa000)                     = 0x557a6efaa000
+brk(0x557a6efcb000)                     = 0x557a6efcb000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/dis.py", {st_mode=S_IFREG|0644, st_size=45533, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/dis.py", {st_mode=S_IFREG|0644, st_size=45533, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/dis.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=54224, ...}) = 0
+brk(0x557a6eff2000)                     = 0x557a6eff2000
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=969319804}) = 0
+read(3, "+\16\r\n\3\0\0\0\30\356\354)\273\26 `\343\0\0\0\0\0\0\0\0\0\0\0\0\30\0\0"..., 54225) = 54224
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=969590873}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=969664210}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/dis.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=45533, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=970022096}) = 0
+read(3, "\"\"\"Disassembler of Python byte c"..., 45534) = 45533
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=970393603}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=970470293}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/opcode.py", {st_mode=S_IFREG|0644, st_size=3152, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/opcode.py", {st_mode=S_IFREG|0644, st_size=3152, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/opcode.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=4488, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=971796442}) = 0
+read(3, "+\16\r\n\3\0\0\0\307\261\1CY\301\243\270\343\0\0\0\0\0\0\0\0\0\0\0\0\n\0\0"..., 4489) = 4488
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=972079664}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=972179892}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/opcode.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=3152, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=972526743}) = 0
+read(3, "\n\"\"\"\nopcode module - potentially"..., 3153) = 3152
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=972665595}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=972712251}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_opcode_metadata.py", {st_mode=S_IFREG|0644, st_size=10115, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/_opcode_metadata.py", {st_mode=S_IFREG|0644, st_size=10115, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/_opcode_metadata.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=10402, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=973577423}) = 0
+read(3, "+\16\r\n\3\0\0\0\2661\32\3034k\20\224\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0"..., 10403) = 10402
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=973727310}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=973777459}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/_opcode_metadata.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=10115, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=974062078}) = 0
+read(3, "# This file is generated by Tool"..., 10116) = 10115
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=974210709}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=974261137}) = 0
+close(3)                                = 0
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.cpython-314-x86_64-linux-gnu.so", 0x7ffc34456220, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.abi3.so", 0x7ffc34456220, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.so", 0x7ffc34456220, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.py", {st_mode=S_IFREG|0644, st_size=4767, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.py", {st_mode=S_IFREG|0644, st_size=4767, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/importlib/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=4615, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976317098}) = 0
+read(3, "+\16\r\n\3\0\0\0g\224\321\337u3\323\340\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0"..., 4616) = 4615
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976467055}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976519928}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/importlib/__init__.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=4767, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976788622}) = 0
+read(3, "\"\"\"A pure Python implementation "..., 4768) = 4767
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976935507}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=976985166}) = 0
+close(3)                                = 0
+brk(0x557a6f013000)                     = 0x557a6f013000
+brk(0x557a6f035000)                     = 0x557a6f035000
+newfstatat(AT_FDCWD, "/home/akira/others", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/contextlib.py", {st_mode=S_IFREG|0644, st_size=27801, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/python3.14/contextlib.py", {st_mode=S_IFREG|0644, st_size=27801, ...}, 0) = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/__pycache__/contextlib.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=31136, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986196341}) = 0
+read(3, "+\16\r\n\3\0\0\0\221\367\177D&\273,U\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0"..., 31137) = 31136
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986356077}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986408042}) = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/python3.14/contextlib.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=27801, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986681835}) = 0
+read(3, "\"\"\"Utilities for with-statement "..., 27802) = 27801
+read(3, "", 1)                          = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986835843}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=986886760}) = 0
+close(3)                                = 0
+ioctl(2, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+newfstatat(AT_FDCWD, "/home/akira/others/simulation.py", {st_mode=S_IFREG|0644, st_size=498, ...}, 0) = 0
+openat(AT_FDCWD, "/home/akira/others/simulation.py", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=498, ...}) = 0
+lseek(3, 0, SEEK_CUR)                   = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988385148}) = 0
+read(3, "#!/usr/bin/env python3\n\nimport o"..., 131072) = 498
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988545931}) = 0
+read(3, "", 8192)                       = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988664738}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988715376}) = 0
+close(3)                                = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988867219}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=988918834}) = 0
+write(2, "Traceback (most recent call last"..., 35) = 35
+openat(AT_FDCWD, "<unknown>", O_RDONLY) = -1 ENOENT (No such file or directory)
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989333994}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989388333}) = 0
+write(2, "  File \33[35m\"/home/akira/others/"..., 110) = 110
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989578661}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989655002}) = 0
+write(2, "\33[1;35mModuleNotFoundError\33[0m: "..., 68) = 68
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989905746}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=989979642}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=990091045}) = 0
+rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, {sa_handler=0x7f8dc44dc409, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK, sa_restorer=0x7f8dc403e8f0}, 8) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996427395}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996502548}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996554024}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996603614}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996681701}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996728357}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996779275}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996826001}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996871750}) = 0
+clock_gettime(CLOCK_MONOTONIC, {tv_sec=15162, tv_nsec=996918127}) = 0
+munmap(0x7f8dc428c000, 208896)          = 0
+munmap(0x7f8dc3b00000, 1048576)         = 0
+munmap(0x7f8dc3a00000, 1048576)         = 0
+munmap(0x7f8dc4300000, 1048576)         = 0
+munmap(0x7f8dc4be8000, 16384)           = 0
+exit_group(1)                           = ?
++++ exited with 1 +++
