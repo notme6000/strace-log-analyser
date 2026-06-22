@@ -25,6 +25,8 @@ def build_parser() -> argparse.ArgumentParser:
                     help="Output format (default: console)")
     p.add_argument("--rules", action="append", default=None,
                     help="Enable a specific rule (may be repeated)")
+    p.add_argument("--rules-dir", default=None,
+                    help="Directory with custom .rules DSL files")
     p.add_argument("--threshold", type=float, default=None,
                     help="Slow-call threshold in milliseconds")
     p.add_argument("--watch", "-w", action="store_true",
@@ -66,7 +68,7 @@ def main(argv: list[str] | None = None):
         config.setdefault("alerts", {}).setdefault("jsonl", {})["enabled"] = True
         config.setdefault("alerts", {}).setdefault("console", {})["enabled"] = False
 
-    analyser = StraceAnalyser(config)
+    analyser = StraceAnalyser(config, custom_rules_dir=args.rules_dir)
 
     if args.input == "-":
         analyser.analyse_lines(sys.stdin)

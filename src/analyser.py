@@ -5,15 +5,20 @@ from typing import Optional
 from .parser import StraceLogParser, StraceRecord
 from .context import ContextAggregator
 from .rules import builtin_rules, BaseRule, Alert
+from .ruledsl import load_rule_files, RuleDef, CustomRule
 from .alert import AlertManager
 
 
 class StraceAnalyser:
-    def __init__(self, config: Optional[dict] = None):
+    def __init__(self, config: Optional[dict] = None, custom_rules_dir: Optional[str] = None):
         self.config = config or {}
         self.parser = StraceLogParser(keep_raw=True)
         self.context = ContextAggregator()
         self.rules: list[BaseRule] = builtin_rules(config)
+        # Load custom DSL rules
+        if custom_rules_dir:
+            for rdef in load_rule_files(custom_rules_dir):
+                self.rules.append(CustomRule(rdef))
         self.alerts = AlertManager(config)
         self._stats = {"lines": 0, "records": 0}
 

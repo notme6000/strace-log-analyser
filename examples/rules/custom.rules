@@ -1,0 +1,59 @@
+// Custom strace-analyser rules
+// Syntax: rule "name" severity = "level" when: EXPR alert: "MESSAGE" end
+// Fields: syscall, pid, retval, error, args, duration, timestamp, raw
+// Operators: == != < > <= >= in contains and or not
+// Message supports {field} interpolation
+
+rule "shadow_access"
+    severity = "error"
+    when: syscall in ("open", "openat", "stat") and args contains "/etc/shadow"
+    alert: "Sensitive file /etc/shadow accessed via {syscall} (pid {pid})"
+end
+
+rule "ssh_key_access"
+    severity = "critical"
+    when: syscall in ("open", "openat", "stat") and args contains ".ssh/id_rsa"
+    alert: "SSH private key accessed via {syscall} (pid {pid})"
+end
+
+rule "reverse_shell_port"
+    severity = "critical"
+    when: syscall == "connect" and args contains "htons(4444)"
+    alert: "Potential reverse shell on port 4444 (pid {pid})"
+end
+
+rule "bind_to_shell_port"
+    severity = "critical"
+    when: syscall == "bind" and args contains "htons(1337)"
+    alert: "Process binding to port 1337 (pid {pid})"
+end
+
+rule "fileless_exec"
+    severity = "critical"
+    when: syscall == "execve" and args contains "memfd:"
+    alert: "Fileless execution via memfd (pid {pid})"
+end
+
+rule "root_etc_access"
+    severity = "warn"
+    when: syscall in ("open", "openat", "stat") and (args contains "/etc/" or args contains "/root/")
+    alert: "Access to system directory via {syscall}: {args}"
+end
+
+rule "failed_connect"
+    severity = "warn"
+    when: syscall == "connect" and retval == "-1"
+    alert: "Connection failed (pid {pid}): {error}"
+end
+
+rule "slow_open"
+    severity = "warn"
+    when: syscall == "open" and duration > 500
+    alert: "Slow open() call: {duration}ms (pid {pid})"
+end
+
+rule "high_fd_open"
+    severity = "info"
+    when: syscall == "open" and retval == "100"
+    alert: "High file descriptor opened: fd 100 via {syscall} (pid {pid})"
+end
