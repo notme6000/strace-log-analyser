@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+env/
+
+# Testing
+.pytest_cache/
+
+# Output
+alerts.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
